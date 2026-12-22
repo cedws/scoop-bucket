@@ -1,19 +1,19 @@
 {
-    "version": "0.2.1",
+    "version": "0.3.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/cedws/amnesia/releases/download/v0.2.1/amnesia_0.2.1_windows_amd64.tar.gz",
+            "url": "https://github.com/cedws/amnesia/releases/download/v0.3.0/amnesia_0.3.0_windows_amd64.tar.gz",
             "bin": [
                 "amnesia.exe"
             ],
-            "hash": "d2b497fd7c235828aa9af5b9b30247da45d13f29295b6f841b9e2dac5fe2d1ac"
+            "hash": "9e4640c86d8304e9f60303013c000198cf763c9598009f114f36f45870cc8766"
         },
         "arm64": {
-            "url": "https://github.com/cedws/amnesia/releases/download/v0.2.1/amnesia_0.2.1_windows_arm64.tar.gz",
+            "url": "https://github.com/cedws/amnesia/releases/download/v0.3.0/amnesia_0.3.0_windows_arm64.tar.gz",
             "bin": [
                 "amnesia.exe"
             ],
-            "hash": "baea8671339bb9198ec0fa5c998c9b9fdc7c7b3de39ec1c76e84b3652ffe9e9f"
+            "hash": "620b04b10475e04a08390bbbd6d310fb83ed910444043d0d2f7a6f8e5deba4e2"
         }
     }
 }
